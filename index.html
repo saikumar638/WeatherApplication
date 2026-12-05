@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather</title>
+    <link rel="stylesheet" href="./p2.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Weather Application</h1>
+
+        <div class="search">
+            <input type="text" id="city"
+                   placeholder="Enter city name">
+
+            <button onclick="getWeather()">
+                Search
+            </button>
+        </div>
+
+        <div class="weather">
+
+            <img  id="weatherIcon" src="" alt="weather icon" style="display:none; width: 100px;">
+
+            <h2 id="cityName">City Name</h2>
+
+            <h1 id="temperature">-- °C</h1>
+
+            <p id="description">Weather Condition</p>
+
+            <div class="details">
+                <p>Humidity: <span id="humidity">--</span>%</p>
+                <p>Wind Speed: <span id="wind">--</span> m/s</p>
+            </div>
+        </div>
+        <h2>5-Day Weather Forecast</h2>
+
+        <div id="forecast" class="forecast-container">
+          <!-- Forecast cards will appear here -->
+          </div>
+
+    </div>
+
+    <script src="./p3.js"></script>
+</body>
+</html>
